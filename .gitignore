@@ -1,7 +1,18 @@
-# Idris 2
-*.ttc
-*.ttm
-
-# Idris 1
-*.ibc
-*.o
+build/debug
+SMOScripting/bin
+SMOScripting/obj
+TestResults
+todo_tracking_business/bin
+todo_tracking_business/obj
+todo_tracking_commonlib/bin
+todo_tracking_commonlib/obj
+todo_tracking_dal/bin
+todo_tracking_dal/obj
+todo_tracking_dto/bin
+todo_tracking_dto/obj
+todo_tracking_setup/debug
+todo_tracking_setup/release
+todo_tracking_TestProject/bin
+todo_tracking_TestProject/obj
+todo_tracking_ui/obj
+todo_tracking_ui/bin
